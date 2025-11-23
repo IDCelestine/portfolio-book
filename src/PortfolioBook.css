@@ -1,0 +1,363 @@
+/* Reset */
+body, html, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #eae7dc;
+  font-family: Arial, sans-serif;
+}
+
+/* Book container */
+.book-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Flipbook shadow */
+.flipbook {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  max-width: 95vw;
+  max-height: 95vh;
+}
+
+/* Generic page */
+.page {
+  background: rgb(238, 233, 233);
+  border: 5px solid white;
+  box-sizing: border-box;
+  height: 100%;
+  width: 100%;
+  position: relative;
+  overflow-y: auto;
+}
+
+/* Page headings */
+.page h2 {
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 1.6rem;
+  color: #333;
+}
+
+/* Cover container */
+.cover-container {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+/* Cover image */
+.cover-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Cover overlay */
+.cover-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.cover-text-container {
+  background: rgba(0,0,0,0.7);
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  color: white;
+  animation: slideUp 1.2s ease forwards;
+  margin-top: 400px;
+}
+
+.cover-text-container h1 {
+  margin: 0 0 10px;
+  font-size: 2.2rem;
+}
+
+.cover-text-container p {
+  margin: 0 0 15px;
+  font-size: 1.2rem;
+}
+
+/* Social icons */
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.social-icons a {
+  color: white;
+  font-size: 1.5rem;
+  transition: transform 0.3s;
+}
+
+.social-icons a:hover {
+  transform: scale(1.2);
+}
+
+/* Cover buttons */
+.cover-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.cover-buttons button {
+  padding: 10px 18px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.cover-buttons button:first-child {
+  background: #f5a623;
+  color: #fff;
+}
+
+.cover-buttons button:first-child:hover {
+  background: #d48806;
+}
+
+.cover-buttons button:last-child {
+  background: #4caf50;
+  color: #fff;
+}
+
+.cover-buttons button:last-child:hover {
+  background: #388e3c;
+}
+
+/* About page */
+.about-page {
+  display: flex;
+  flex-direction: column; /* Stack items vertically */
+  justify-content: flex-start; /* Start from top */
+  align-items: center;       /* Center horizontally */
+  text-align: center;
+  padding: 40px 20px;       /* Some padding around */
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #333;
+  animation: fadeIn 1.2s ease forwards;
+}
+
+/* Skills page */
+.skills-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  padding: 20px;
+}
+.skills-page h2 {
+  margin-top: 40px; /* push the title down */
+  text-align: center; /* optional, center it horizontally */
+}
+
+
+.skill-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 90px;
+  height: 90px;
+  background: #f5f5f5;
+  border-radius: 10px;
+  justify-content: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.skill-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.skill-icon {
+  font-size: 1.8rem;
+  margin-bottom: 5px;
+}
+
+.skill-name {
+  font-size: 0.9rem;
+  text-align: center;
+  
+}
+
+/* Projects page */
+.projects-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 15px;
+  padding: 10px;
+  animation: fadeIn 1.2s ease forwards;
+
+}
+.projects-page h2 {
+  margin-top: 40px; /* push the title down */
+  text-align: center; /* optional, center it horizontally */
+}
+
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background: #fafafa;
+  border-radius: 10px;
+  padding: 10px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.project-card img {
+  width: 100%;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 8px;
+}
+
+.project-card h3 {
+  margin: 5px 0;
+  font-size: 1rem;
+  color: #333;
+}
+
+.project-card p {
+  font-size: 0.85rem;
+  color: #555;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Contact page */
+.contact-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  animation: fadeIn 1.2s ease forwards;
+}
+.contact-page h2 {
+  margin-top: 40px; /* push the title down */
+  text-align: center; /* optional, center it horizontally */
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  width: 80%;
+  max-width: 300px;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 8px;
+  font-size: 0.9rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  resize: none;
+}
+
+.contact-form button {
+  padding: 10px;
+  background: #2196f3;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.contact-form button:hover {
+  background: #1769aa;
+}
+
+/* Footer page number */
+.page-footer {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  text-align: center;
+  padding: 8px 0;
+  font-size: 0.85rem;
+  color: #333;
+  background: rgba(255,255,255,0.7);
+}
+
+/* Navigation buttons */
+.nav-button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.7);
+  border: none;
+  color: white;
+  font-size: 2rem;
+  width: 40px;
+  height: 50px;
+  cursor: pointer;
+  z-index: 50;
+}
+
+.nav-left { left: 10px; }
+.nav-right { right: 10px; }
+
+.nav-button:hover { background: rgba(0,0,0,0.9); }
+
+/* Animations */
+@keyframes fadeIn {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+@keyframes slideUp {
+  0% { opacity: 0; transform: translateY(30px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* Mobile adjustments */
+@media (max-width: 600px) {
+  .cover-text-container h1 {
+    font-size: 1.8rem;
+  }
+  .cover-text-container p {
+    font-size: 1rem;
+  }
+  .skills-container {
+    gap: 10px;
+  }
+  .skill-card {
+    width: 70px;
+    height: 70px;
+  }
+  .projects-container {
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: 10px;
+  }
+}
